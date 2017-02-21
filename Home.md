@@ -1,4 +1,4 @@
-![Our own Language](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwiv9f3DxaHSAhUhSI8KHZzvDOAQjBwIBA&url=http%3A%2F%2Fcreateyourproglang.com%2Fimages%2Flogo.png&psig=AFQjCNFXLlFtgEp1mh5pjTEVzW4sLVcPeg&ust=1487778634105379)Welcome to the Develop-own-programming-language-by-using-java wiki!
+Welcome to the Develop-own-programming-language-by-using-java wiki!
 
 1.INTRODUCTION
 Welcome to Anello.
